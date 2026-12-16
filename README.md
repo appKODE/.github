@@ -14,4 +14,4 @@ Shared GitHub Actions for appKODE libraries.
 2. Add a `## X.Y.Z - YYYY-MM-DD` section to `CHANGELOG.md`.
 3. Merge, then push tag `vX.Y.Z`. CI publishes to Maven Central and creates the GitHub Release.
 
-Maven Central limits the org's releases and files per month, so batch releases (see the hand-over doc).
+Maven Central limits the org's releases and files per month, so batch releases.
